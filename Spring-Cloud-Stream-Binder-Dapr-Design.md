@@ -69,15 +69,15 @@ public Consumer<Message<String>> consume() {
 # Scope
 
 
-|Stream Feature|  |  |
+|Stream Feature| Support | Currently Support |
 |--|--|--|
-| Consumer Groups |  |  |
-| Consumer Types |  |  |
-| Partitioning Support |  |  |
-|Error Handling|||
-|Event Routing|||
-|Health Indicator|||
-|Producing and Consuming Messages|||
+| Consumer Groups |  |  
+| Consumer Types |  |  
+| Partitioning Support |  |  
+|Error Handling|☑️|
+|Event Routing|☑️|
+|Health Indicator|☑️|
+|Producing and Consuming Messages|☑️|☑️|
 
 # Dependency
 
